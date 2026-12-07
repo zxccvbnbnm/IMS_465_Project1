@@ -1,29 +1,34 @@
 using System.Security.Cryptography.X509Certificates;
 using UnityEditor;
 using UnityEngine;
+using UnityEngine.UI;
 
 public class Player : MonoBehaviour
 {
 
+    public int coins;
     public int health = 100;
 
     public float moveSpeed = 5f;
     public float jumpForce = 10f;
 
-
-
     public Transform groundCheck;
     public float groundCheckRadius = 0.2f;
     public LayerMask groundLayer;
+
+    public int extraJumpsValue = 1;
+
+    public bool canGrab;
+
+    public Image healthImage;
+
+
     private bool isGrounded;
 
     private bool canJump = true;
     private Rigidbody2D rb;
 
 
-    public bool canGrab;
-
-    public int extraJumpsValue = 1;
     private int extraJumps;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -64,6 +69,7 @@ public class Player : MonoBehaviour
 
         }
 
+        healthImage.fillAmount = health / 100f;
 
     }
 
@@ -106,8 +112,21 @@ public class Player : MonoBehaviour
             }
 
         }
+        else if (collision.gameObject.tag == "Die")
+        {
+            health -= 100;
+
+            if (health <= 0)
+            {
+                Die();
+            }
+
+        }
+
     }
-  
+
+
+
     private void Die()
     {
         UnityEngine.SceneManagement.SceneManager.LoadScene("GameScene");

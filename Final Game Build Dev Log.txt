@@ -1,0 +1,5 @@
+Final Game Build Dev Log
+
+The final sprint of the project was a huge success. For new features, I added a menu screen with functional play and quit buttons, a health bar, collectible coins, more playable parts to the level, a camera that follows the player, a flag that ends the game when touched, and Win UI that lets you restart. The only feature I wanted to add that I couldn't get to work was a block that kills the player if they fall out of bounds. 
+
+I had no issues making the final executable for the game. 

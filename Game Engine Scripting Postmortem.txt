@@ -1,0 +1,7 @@
+Game Engine Scripting Postmortem
+
+I think the thing that ended up working the best for me was the flexibility of the tile set. In the beginning I set it up so that the player automatically collides with any specified tile. This means I could rearrange a bunch of pieces of my scene to suit my needs without messing anything up. 
+
+The thing that was most difficult for me was making draggable object at the beginning of the semester. I could not really find a good tutorial for it, and I think it still ended up a little clunky. Player movement was easy to implement, but I could never quite figure out why the player gets stuck in walls and floors so easily. 
+
+All in all, I got more done than I expected to, and I am really satisfied with the results. I decided to forego a lot of animations in favor of adding game features since I felt like it improved playability. Polish is nice, but I don't think its as necessary for a project this small.

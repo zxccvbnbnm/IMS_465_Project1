@@ -1,0 +1,3 @@
+In this sprint I worked on adding moving platforms and enemies for the player to navigate around.
+
+I ran into a decent amount of hurdles when I was working on this sprint. The biggest one was that I wasn't able to drag game objects into my scene to make them. To fix this, I just added an empty game object in first, then added the sprite onto it with a sprite renderer. There was also the usual spelling errors that messed with the code. I also ended up having to shave down my scope a bit, as I could not get my enemies to patrol back and fourth in the scene, so I focused on it causing damage instead. 
